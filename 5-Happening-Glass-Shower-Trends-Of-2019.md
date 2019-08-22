@@ -1,6 +1,6 @@
 Are you planning to redesign your bathroom? Are you bored with your tacky shower curtains? Then, you need to think a little bit careful because your washroom is the first place where you go every day before ending and starting your day. Especially, your shower stall is the most important part of your life as you relax and wash off your daily burdens under the pressure of water. 
 
-Well, if you are going to hire a  to design your shower stall, then don’t forget to check out first all the awesome trends prevailing in the market. Such as -
+Well, if you are going to hire a  [glass shower company in Toronto ](https://www.cpgmvaughan.com/)  to design your shower stall, then don’t forget to check out first all the awesome trends prevailing in the market. Such as -
 
 **#1. Frame less Glass Doors**
 
